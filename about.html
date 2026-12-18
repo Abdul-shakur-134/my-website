@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head><title>About Us</title>
+<style>
+body { font-family: Arial; margin: 0; }
+.topbar { background: black; color: white; padding: 15px; font-size: 20px; }
+.menu-btn { font-size: 26px; cursor: pointer; color: white; background: none; border: none; }
+.sidebar {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: #111;
+  overflow-x: hidden;
+  transition: 0.3s;
+  padding-top: 60px;
+  z-index: 100;
+}
+.sidebar a {
+  padding: 15px 25px;
+  text-decoration: none;
+  font-size: 20px;
+  color: white;
+  display: block;
+}
+.sidebar a:hover { background: #333; }
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 30px;
+  color: white;
+  cursor: pointer;
+}
+.content { padding: 20px; }
+</style>
+
+</head>
+<body style="font-family: Arial; margin: 20px;">
+<!-- TOP BAR WITH MENU ICON -->
+<div class="topbar">
+<button class="menu-btn" onclick="openMenu()">&#9776;</button>
+MY PHONE ACCESSORIES SHOP
+</div>
+
+<!-- SIDE PAGE - COVERS HALF SCREEN -->
+<div id="mySidebar" class="sidebar">
+<span class="close-btn" onclick="closeMenu()">&times;</span>
+<a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+<a href="products.html">Products</a>
+<a href="signin.html">Sign In</a>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="content">
+<h2>Welcome!</h2>
+<p>Best covers, chargers, earphones and power banks in Kampala at good prices.</p>
+<p><a href="products.html">Click Here To See Our Products</a></p>
+</div>
+
+<script>
+function openMenu() {
+  document.getElementById("mySidebar").style.width = "50%";
+}
+function closeMenu() {
+  document.getElementById("mySidebar").style.width = "0";
+}
+</script>
+
+
+<h1>About Us</h1>
+<p>
+<a href="index.html">Home</a> |
+<a href="about.html">About Us</a> |
+<a href="products.html">Products</a> |
+<a href="signin.html">Sign In</a>
+</p>
+<hr>
+
+<p>We sell original phone accessories in Kampala, Uganda.</p>
+<p>We deliver fast and we give warranty on chargers and power banks.</p>
+<p>Location: Kampala</p>
+<p>WhatsApp: +256 700 000 000</p>
+
+<p><a href="products.html">Go To Products</a></p>
+<p><a href="index.html">Back To Home</a></p>
+
+</body>
+</html>
